@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Safe Keyboard</string>
+    <string name="keyboard_name">Safe Keyboard</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="enable_keyboard">Enable Keyboard</string>
+    <string name="select_keyboard">Select Keyboard</string>
+    <string name="test_here_hint">Test the keyboard here...</string>
+</resources>

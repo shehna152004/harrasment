@@ -1,0 +1,16 @@
+To use the TFLite integration, ensure you add the following to your keyboard module's build.gradle file:
+
+dependencies {
+    implementation 'org.tensorflow:tensorflow-lite:2.9.0'
+    // Optional: implementation 'org.tensorflow:tensorflow-lite-support:0.4.2'
+}
+
+android {
+    aaptOptions {
+        noCompress "tflite"
+    }
+}
+
+Important:
+1. Place your 'model.tflite' file in keyboard/src/main/assets/
+2. Sync Project with Gradle Files.

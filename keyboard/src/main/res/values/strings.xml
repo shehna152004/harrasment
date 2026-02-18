@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="keyboard_name">Safe Keyboard</string>
+    <string name="settings_name">Keyboard Settings</string>
+    <string name="harassment_warning">Warning: Harassment detected!</string>
+    <string name="settings_title">Safe Keyboard Settings</string>
+    <string name="manage_keywords">Manage Harassment Keywords</string>
+    <string name="keywords_hint">Enter keywords separated by commas</string>
+    <string name="save_settings">Save Settings</string>
+</resources>

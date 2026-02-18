@@ -1,0 +1,3 @@
+rootProject.name = "harrasment"
+include ':app'
+include ':keyboard'

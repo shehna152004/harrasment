@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1A1A1A"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <!-- Keyboard Row 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/KeyButton" android:text="Q" />
+        <Button style="@style/KeyButton" android:text="W" />
+        <Button style="@style/KeyButton" android:text="E" />
+        <Button style="@style/KeyButton" android:text="R" />
+        <Button style="@style/KeyButton" android:text="T" />
+        <Button style="@style/KeyButton" android:text="Y" />
+        <Button style="@style/KeyButton" android:text="U" />
+        <Button style="@style/KeyButton" android:text="I" />
+        <Button style="@style/KeyButton" android:text="O" />
+        <Button style="@style/KeyButton" android:text="P" />
+    </LinearLayout>
+
+    <!-- Keyboard Row 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+        <Button style="@style/KeyButton" android:text="A" />
+        <Button style="@style/KeyButton" android:text="S" />
+        <Button style="@style/KeyButton" android:text="D" />
+        <Button style="@style/KeyButton" android:text="F" />
+        <Button style="@style/KeyButton" android:text="G" />
+        <Button style="@style/KeyButton" android:text="H" />
+        <Button style="@style/KeyButton" android:text="J" />
+        <Button style="@style/KeyButton" android:text="K" />
+        <Button style="@style/KeyButton" android:text="L" />
+    </LinearLayout>
+
+    <!-- Keyboard Row 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button style="@style/KeyButton" android:text="Z" />
+        <Button style="@style/KeyButton" android:text="X" />
+        <Button style="@style/KeyButton" android:text="C" />
+        <Button style="@style/KeyButton" android:text="V" />
+        <Button style="@style/KeyButton" android:text="B" />
+        <Button style="@style/KeyButton" android:text="N" />
+        <Button style="@style/KeyButton" android:text="M" />
+        <Button
+            android:id="@+id/btn_delete"
+            style="@style/KeyButton"
+            android:layout_weight="1.5"
+            android:text="DEL"
+            android:backgroundTint="#FF4444" />
+    </LinearLayout>
+
+    <!-- Keyboard Row 4 (Space) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/btn_space"
+            style="@style/KeyButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="SPACE" />
+    </LinearLayout>
+
+</LinearLayout>
